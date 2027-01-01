@@ -1,0 +1,269 @@
+{
+  "location": "Point Fortin (Point 14), Trinidad and Tobago",
+  "purpose": "Local retail & business directory for web development outreach",
+  "businesses": {
+    "with_standalone_website": [
+      {
+        "name": "Massy Stores",
+        "category": "Supermarket & Pharmacy",
+        "address": "Cor. Guapo Cap-De-Ville & Point Fortin Main Rd",
+        "rating": 4.1,
+        "reviews": 894,
+        "website": "massystorestt.com",
+        "notes": "Operates via national chain corporate website"
+      },
+      {
+        "name": "Bright Ideas",
+        "category": "Home Store, Appliances & Electronics",
+        "address": "58G8+J26",
+        "rating": 4.1,
+        "reviews": 85,
+        "website": "brightideashomestore.com",
+        "notes": "Active e-commerce catalog"
+      },
+      {
+        "name": "Derobe Enterprises",
+        "category": "Lingerie, Apparel & Herbal Spa",
+        "address": "67 Point Fortin Main Rd",
+        "rating": 5.0,
+        "reviews": 5,
+        "website": "ecwid.com",
+        "notes": "Online storefront via Ecwid"
+      },
+      {
+        "name": "Jamar Studio & Print Shop",
+        "category": "Printing & Stationery Retail",
+        "address": "4 Adventure Rd",
+        "rating": 3.7,
+        "reviews": 21,
+        "website": "jamartt.com",
+        "notes": "Official business website"
+      }
+    ],
+    "social_media_and_whatsapp_only": [
+      {
+        "name": "Triple A Fashion",
+        "category": "Clothing Boutique",
+        "address": "3 Hollywood St",
+        "rating": 5.0,
+        "reviews": 5,
+        "social": { "instagram": "@triple.fashion.tt", "whatsapp": true }
+      },
+      {
+        "name": "Lilybug",
+        "category": "Beauty Supplies, Jewelry & Fragrances",
+        "address": "53 Main Road",
+        "rating": 5.0,
+        "reviews": 8,
+        "social": { "instagram": "@lilybug_868", "whatsapp": true }
+      },
+      {
+        "name": "Black Gadgets Ltd",
+        "category": "Cell Phones, Electronics & Repairs",
+        "address": "18 Adventure Rd",
+        "rating": 5.0,
+        "reviews": 8,
+        "social": { "facebook": true }
+      },
+      {
+        "name": "Shop Green Living",
+        "category": "Home & Garden / Variety Store",
+        "address": "23 Corner Guapo, Warden Road Junction Cap-de-Ville, Main Road",
+        "rating": 4.8,
+        "reviews": 8,
+        "social": { "facebook": "GreenLivingInvestments" }
+      },
+      {
+        "name": "Chloe's Closet",
+        "category": "Women's Clothing & Accessories",
+        "address": "24 Guava Rd",
+        "rating": 4.9,
+        "reviews": 8,
+        "social": { "instagram": true },
+        "notes": "Advertises inventory and pricing via Instagram (23 Guava Road)"
+      },
+      {
+        "name": "Wayne Electronics",
+        "category": "Electronics & Mobile Retailer",
+        "address": "80 Point Fortin Main Rd",
+        "rating": 4.2,
+        "reviews": 181,
+        "social": { "facebook": true },
+        "notes": "Posts monthly price lists and phone deals on Facebook"
+      },
+      {
+        "name": "Scorpio Tech",
+        "category": "Cell Phones & Repairs",
+        "address": "49 Point Fortin Main Rd",
+        "rating": 4.5,
+        "reviews": 44,
+        "social": { "facebook": true, "whatsapp": true }
+      }
+    ],
+    "no_listed_website_general_retail": [
+      { "name": "Persad's Investments LTD", "category": "Supermarket & General Variety", "address": "Wickham St" },
+      { "name": "Southern Food Basket Market Place", "category": "Supermarket & Fresh Produce", "address": "Point Fortin Main Rd" },
+      { "name": "Lee's Supermarket", "category": "Grocery Store", "address": "Guapo Cap de Ville Rd" },
+      { "name": "Budget Rite Supermarket", "category": "Supermarket", "address": "Main Rd" },
+      { "name": "Peiping Supermarket", "category": "Supermarket", "address": "Adventure Rd" },
+      { "name": "More Low Chinese Supermarket", "category": "Grocery, Stationery & Household Variety", "address": null },
+      { "name": "Tristex Enterprises", "category": "Electronics, Gaming & Computer Accessories", "address": "Tanner Street" },
+      { "name": "Cutting Edge Electronics", "category": "Electronics Store", "address": "School Road" },
+      { "name": "Ferozas Furniture & Appliances", "category": "Home Furnishings & Appliances", "address": "Main Road" },
+      { "name": "Point Fortin Hardware Ltd", "category": "Building Supplies & Hardware", "address": "Guapo Cap-De-Ville Road" },
+      { "name": "K&C Hardware & Construction Ltd", "category": "Hardware & Building Supplies", "address": null },
+      { "name": "Neblett's Mall", "category": "Multi-tenant Commercial Plaza", "address": "Adventure Road" },
+      { "name": "C & M Pharmacy", "category": "Retail Pharmacy", "address": "Guapo Cap-de-Ville Road" },
+      { "name": "New Found Mini Mart", "category": "Mini-mart", "address": null },
+      { "name": "Simon's One Stop Shop", "category": "Mini-mart", "address": null },
+      { "name": "Yves One Stop Shop", "category": "Mini-mart", "address": null },
+      { "name": "H&R Drugs", "category": "Pharmacy", "address": null },
+      { "name": "Health Image Pharmacy", "category": "Pharmacy", "address": null }
+    ],
+    "outreach_leads_by_sector": {
+      "auto_parts_and_services": [
+        {
+          "name": "FR Auto Shop",
+          "address": "138 S.M.R",
+          "phone": "(868) 353-0803",
+          "whatsapp": "(868) 474-3727",
+          "rating": 5.0,
+          "reviews": 7,
+          "opportunity": "Searchable parts catalog or quote-request form"
+        },
+        {
+          "name": "Car Planet Auto Supplies LTD",
+          "address": "589C+GQ6 (near Main Rd)",
+          "phone": "(868) 648-0256",
+          "rating": 4.8,
+          "reviews": 4,
+          "opportunity": "Relies on mobile Facebook posts for foreign used parts and batteries"
+        },
+        {
+          "name": "Point Fortin Auto Supplies",
+          "address": "58F9+7WJ (near Adventure/Main Rd)",
+          "phone": "(868) 648-3287",
+          "rating": 4.3,
+          "reviews": 4,
+          "opportunity": "Uses Instagram for restocks and handles special orders manually"
+        },
+        {
+          "name": "L.A Car Parts Ltd",
+          "address": "27 Tom Trace, Cap de Ville",
+          "phone": "(868) 724-4713",
+          "rating": 3.8,
+          "reviews": 5,
+          "opportunity": "Offers delivery and 24-hour inquiries via Facebook/WhatsApp; e-commerce or automated inquiry setup"
+        },
+        {
+          "name": "Valservin Auto Services Ltd",
+          "address": "1916 S Central Rd",
+          "phone": "(868) 333-4348",
+          "rating": 4.8,
+          "reviews": 31,
+          "opportunity": "Service bay booking or battery ordering site"
+        }
+      ],
+      "salons_spas_and_wellness": [
+        {
+          "name": "E'lite Beauty Lounge",
+          "address": "Point Fortin Main Rd",
+          "phone": "(868) 298-9979",
+          "rating": 5.0,
+          "reviews": 40,
+          "opportunity": "Online booking & service menu site"
+        },
+        {
+          "name": "Spa Vais TT",
+          "address": "7 Main Field Rd",
+          "phone": "(868) 368-5708",
+          "rating": 5.0,
+          "reviews": 3,
+          "opportunity": "Upgrade from third-party Fresha link to custom branded domain"
+        },
+        {
+          "name": "The Body L.A.B. by Leah Benjamin Assets Ltd",
+          "address": "LP #68 E St Ext",
+          "phone": "(868) 280-6983",
+          "rating": 5.0,
+          "reviews": 2,
+          "opportunity": "Upgrade from generic Fresha URL to custom client/membership portal"
+        },
+        {
+          "name": "SOS Wellness Women's Spa",
+          "address": "Point Fortin",
+          "phone": "(868) 767-1395",
+          "rating": 5.0,
+          "reviews": 17,
+          "opportunity": "Standalone booking site (currently links Google profile to Facebook)"
+        },
+        {
+          "name": "Stacy's house of hair",
+          "address": "42 Adventure Rd",
+          "phone": "(868) 680-4561",
+          "rating": 4.5,
+          "reviews": 6,
+          "opportunity": "Appointment booking (currently WhatsApp/Facebook)"
+        }
+      ],
+      "restaurants_and_cafes": [
+        {
+          "name": "Souse Master",
+          "address": "Guava Rd",
+          "phone": "(868) 345-3692",
+          "price_range": "$1-150",
+          "rating": 4.3,
+          "reviews": 56,
+          "opportunity": "Digital menu and catering inquiry page"
+        },
+        {
+          "name": "Trini Food Fantasy",
+          "address": "8-10 Point Fortin Main Rd",
+          "phone": null,
+          "rating": 4.1,
+          "reviews": 26,
+          "opportunity": "Google Maps profile completion, menu, and catering page"
+        },
+        {
+          "name": "Paddy's Roti Shop",
+          "address": "12 Agard Rd",
+          "phone": "(868) 648-0323",
+          "rating": 4.1,
+          "reviews": 113,
+          "opportunity": "Simple pre-order menu page for lunch rush pickup"
+        },
+        {
+          "name": "Amorette Cafe",
+          "address": "15 Adventure Rd",
+          "phone": "(868) 790-7469",
+          "rating": null,
+          "reviews": null,
+          "opportunity": "Menu showcase site"
+        }
+      ],
+      "hardware_and_building_supplies": [
+        {
+          "name": "Gup's Hardware & General Supplies Limited",
+          "address": "#23 Richardson Street Mahaica & #15 Adventure Rd",
+          "phone": "(868) 648-4741",
+          "rating": 3.7,
+          "reviews": 62,
+          "opportunity": "Contractor quote form and same-day delivery scheduler"
+        },
+        {
+          "name": "Diamond Hardware",
+          "address": "58G9+G7C (near Adventure Main Rd)",
+          "phone": "(868) 687-2333",
+          "rating": null,
+          "reviews": null,
+          "opportunity": "Web presence for seasonal sales and inventory"
+        }
+      ]
+    }
+  },
+  "outreach_strategies": [
+    "Lead with WhatsApp-integrated mobile-first websites/catalogs that pre-fill structured order or quote messages.",
+    "Offer Google Business Profile optimization alongside starter sites for immediate local search visibility.",
+    "Pitch lightweight static sites with low-overhead hosting so pricing stays affordable in TTD."
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "TriniCart Launchpad",
+  "description": "Point Fortin quick-win demo storefronts, TriniCart ordering flow, Owner fulfillment and invoice desk, and step-by-step client launch plan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
