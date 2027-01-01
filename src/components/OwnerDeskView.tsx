@@ -91,7 +91,7 @@ export function OwnerDeskView({
           <h1 className="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-[#141916] [text-wrap:balance]">
             Owner Desk
           </h1>
-          <p className="text-[15px] leading-relaxed text-[#525C56]">
+          <p className="text-base leading-relaxed text-[#525C56]">
             Every TriniCart request lands here so the business owner decides
             whether to approve and fulfill it or follow up with a WhatsApp
             invoice.
@@ -276,7 +276,7 @@ export function OwnerDeskView({
                       <p className="font-mono text-lg font-semibold text-[#141916] tabular-nums">
                         {formatTTD(order.totalTTD)}
                       </p>
-                      <p className="text-[11px] font-mono text-[#525C56]">
+                      <p className="text-xs font-mono text-[#525C56]">
                         {order.invoiceNumber}
                       </p>
                     </div>

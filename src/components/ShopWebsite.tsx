@@ -316,7 +316,7 @@ export function ShopWebsite({
             </h2>
 
             <p
-              className="text-[15px] leading-relaxed max-w-xl"
+              className="text-base leading-relaxed max-w-xl"
               style={{ color: shop.theme.bannerSub }}
             >
               {shop.tagline}
@@ -435,7 +435,7 @@ export function ShopWebsite({
               {shop.storyTitle}
             </h3>
             <div
-              className="space-y-3 text-[15px] leading-relaxed max-w-2xl"
+              className="space-y-3 text-base leading-relaxed max-w-2xl"
               style={{ color: shop.theme.mutedColor }}
             >
               {shop.storyParagraphs.map((para, idx) => (
@@ -559,7 +559,7 @@ export function ShopWebsite({
                     </p>
                     {item.barcode && (
                       <p
-                        className="text-[11px] font-mono tabular-nums pt-0.5"
+                        className="text-xs font-mono tabular-nums pt-0.5"
                         style={{ color: shop.theme.mutedColor }}
                       >
                         Barcode: {item.barcode}
@@ -581,7 +581,7 @@ export function ShopWebsite({
                         target="_blank"
                         rel="noopener noreferrer"
                         onClick={() => onTrackEvent?.(shop.id, 'trinicart')}
-                        className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-lg whitespace-nowrap shrink-0 transition-opacity hover:opacity-90"
+                        className="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-medium rounded-lg whitespace-nowrap shrink-0 transition-opacity hover:opacity-90"
                         style={{
                           backgroundColor: shop.theme.accentHex,
                           color: shop.theme.ctaTextColor,
@@ -603,20 +603,20 @@ export function ShopWebsite({
                           type="button"
                           onClick={() => onUpdateQty(item.id, -1)}
                           aria-label={`Remove one ${item.name}`}
-                          className="w-7 h-7 flex items-center justify-center rounded-md hover:bg-black/5 cursor-pointer"
+                          className="w-8 h-8 flex items-center justify-center rounded-md hover:bg-black/5 cursor-pointer"
                         >
-                          <Minus className="w-3.5 h-3.5" />
+                          <Minus className="w-4 h-4" />
                         </button>
-                        <span className="w-6 text-center font-mono text-xs font-semibold tabular-nums">
+                        <span className="w-7 text-center font-mono text-sm font-semibold tabular-nums">
                           {existing.quantity}
                         </span>
                         <button
                           type="button"
                           onClick={() => onUpdateQty(item.id, 1)}
                           aria-label={`Add one more ${item.name}`}
-                          className="w-7 h-7 flex items-center justify-center rounded-md hover:bg-black/5 cursor-pointer"
+                          className="w-8 h-8 flex items-center justify-center rounded-md hover:bg-black/5 cursor-pointer"
                         >
-                          <Plus className="w-3.5 h-3.5" />
+                          <Plus className="w-4 h-4" />
                         </button>
                       </div>
                     ) : (

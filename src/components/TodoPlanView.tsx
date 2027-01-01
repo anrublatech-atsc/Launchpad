@@ -52,7 +52,7 @@ export function TodoPlanView({
           <h1 className="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-[#141916] [text-wrap:balance]">
             Launch To-Do Plan
           </h1>
-          <p className="text-[15px] leading-relaxed text-[#525C56]">
+          <p className="text-base leading-relaxed text-[#525C56]">
             Follow this order to land paying Point Fortin clients quickly using
             the five small shops—before spending months on auto-parts catalogs,
             Odoo, or multi-agent AI.

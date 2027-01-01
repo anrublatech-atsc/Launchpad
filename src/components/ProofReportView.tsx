@@ -183,7 +183,7 @@ export function ProofReportView({
           <h1 className="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-[#141916] [text-wrap:balance]">
             Client Proof Report
           </h1>
-          <p className="text-[15px] leading-relaxed text-[#525C56]">
+          <p className="text-base leading-relaxed text-[#525C56]">
             Tracks real button taps from each website plus orders logged in your
             Owner Desk—so you can show an owner exact TT$ results before asking
             for a monthly contract.

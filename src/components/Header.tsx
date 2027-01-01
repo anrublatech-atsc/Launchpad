@@ -85,7 +85,7 @@ export function Header({
                 key={item.id}
                 type="button"
                 onClick={() => onChangeView(item.id)}
-                className={`px-3 py-1.5 text-xs font-medium rounded-md whitespace-nowrap shrink-0 transition-colors cursor-pointer ${
+                className={`px-3.5 py-2 text-sm font-medium rounded-md whitespace-nowrap shrink-0 transition-colors cursor-pointer ${
                   isActive
                     ? 'bg-white text-[#141916] border border-[#DFE4DC]'
                     : 'text-[#525C56]'

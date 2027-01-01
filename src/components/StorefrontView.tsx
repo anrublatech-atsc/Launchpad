@@ -82,7 +82,7 @@ export function StorefrontView({
           <h1 className="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-[#141916] [text-wrap:balance]">
             Client websites ready to link to TriniCart
           </h1>
-          <p className="text-[15px] leading-relaxed text-[#525C56]">
+          <p className="text-base leading-relaxed text-[#525C56]">
             Each business has its own full website with brand styling, story, menu
             or services, hours, location, FAQ, and direct WhatsApp + TriniCart
             ordering links.
@@ -250,7 +250,7 @@ export function StorefrontView({
           }`}
         >
           {/* Minimal browser chrome strip showing the client's future domain */}
-          <div className="px-4 py-2 bg-[#EEF1EC] border-b border-[#DFE4DC] flex items-center justify-between gap-3 text-[11px] text-[#525C56]">
+          <div className="px-4 py-2 bg-[#EEF1EC] border-b border-[#DFE4DC] flex items-center justify-between gap-3 text-xs text-[#525C56]">
             <span className="font-mono truncate">
               https://{activeShop.slug}.tt
             </span>

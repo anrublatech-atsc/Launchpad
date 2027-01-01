@@ -90,7 +90,7 @@ export function DirectoryView({
         <h1 className="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-[#141916] [text-wrap:balance]">
           Outreach Directory
         </h1>
-        <p className="text-[15px] leading-relaxed text-[#525C56]">
+        <p className="text-base leading-relaxed text-[#525C56]">
           Sorted into three practical waves so you stay focused on the fastest
           paying clients first instead of getting bogged down in large catalogs.
         </p>

@@ -57,6 +57,7 @@ Deployment Pipeline:
 .
 ├── .env.example                 # Example env vars injected by AI Studio runtime (unused in static deploy)
 ├── .gitignore                   # Git ignore rules
+├── .node-version                # Pins Node.js 22 for Cloudflare Workers Builds & local tooling
 ├── bun.lock                     # Dependency lockfile
 ├── index.html                   # HTML entry point, OG metadata & Google Fonts (Bricolage, DM Sans, IBM Plex Mono)
 ├── metadata.json                # App metadata manifest
@@ -64,6 +65,7 @@ Deployment Pipeline:
 ├── README.md                    # Project architecture, setup & operations guide
 ├── tsconfig.json                # TypeScript compiler configuration
 ├── vite.config.ts               # Vite build config + copies src/assets/ into dist/src/assets/
+├── wrangler.jsonc               # Cloudflare Workers Static Assets config (serves ./dist as an SPA)
 ├── public/
 │   └── assets/aistudio/         # Source reference attachments
 │       ├── Point_Fortin_Retail___Business_Directory_-_Web_Development_Outreach_d79ed672.json
@@ -170,19 +172,22 @@ npm run preview
 npm run clean
 ```
 
-### Deploy via GitHub → Cloudflare Pages
+### Deploy via GitHub → Cloudflare (Workers Builds & Static Assets)
+
+This repo includes `wrangler.jsonc` (configured to serve `./dist` as a Single-Page Application) and `.node-version` (pins Node.js `22`).
 
 1. Push the repository from **AI Studio** to **GitHub**.
-2. In **Cloudflare Dashboard → Workers & Pages → Create → Pages → Connect to Git**, select your **GitHub** repository.
+2. In **Cloudflare Dashboard → Workers & Pages → Create**, connect your **GitHub** repository.
 3. Configure the build:
-   - **Framework preset:** `Vite`
    - **Build command:** `npm run build`
-   - **Build output directory:** `dist`
-4. Attach your custom domain under **Custom domains**. Future pushes to GitHub auto-deploy automatically.
+   - **Deploy command:** `npx wrangler deploy`
+   - **Node version:** automatically read from `.node-version` (`22`)
+   - **Static assets directory:** automatically read from `wrangler.jsonc` (`./dist`)
+4. Attach your custom domain under **Settings → Domains & Routes → Add Custom Domain**. Future pushes to GitHub auto-deploy automatically.
 
 ### Health Checks & Logs
 
-- **Build & Deploy Logs:** Monitor builds inside **Cloudflare Pages → Deployments**.
+- **Build & Deploy Logs:** Monitor builds inside **Workers & Pages → your project → Deployments**.
 - **Runtime Verification:** Open the deployed URL on desktop and mobile, confirm all 5 websites render cleanly in both **Desktop** and **Phone** previews, test **Export CSV**, and verify the browser DevTools Console has zero errors.
 - **Client-Side Note:** Because persistence uses `localStorage`, orders, tap counters, and pilot settings entered on one device do not automatically sync to another phone.
 
